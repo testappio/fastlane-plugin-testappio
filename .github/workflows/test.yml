@@ -1,7 +1,12 @@
 name: Test
 
 on:
-  push:
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+  workflow_dispatch:
 
 jobs:
   test:
